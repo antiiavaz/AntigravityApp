@@ -1,0 +1,182 @@
+.container {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.backLink {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #a3a3a3;
+    font-size: 0.9rem;
+}
+
+.backLink:hover {
+    color: var(--primary);
+}
+
+.header {
+    margin-bottom: 3rem;
+}
+
+.titleGroup {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.titleGroup h1 {
+    font-size: 2.5rem;
+}
+
+.difficulty {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: var(--surface-hover);
+    border: 1px solid var(--border);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #a3a3a3;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .contentGrid {
+        grid-template-columns: 2fr 1fr;
+        /* Main content vs Sidebar */
+    }
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.section h2 {
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.phases {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.phase h3 {
+    font-size: 1rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.phase p,
+.phase li {
+    color: #d4d4d4;
+    line-height: 1.6;
+}
+
+.phase ul {
+    list-style-position: inside;
+    padding-left: 0.5rem;
+}
+
+.muscleGroup h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #a3a3a3;
+    margin-bottom: 0.5rem;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tagPrimary {
+    background: var(--primary);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+}
+
+.tagSecondary {
+    background: var(--surface-hover);
+    color: #a3a3a3;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+}
+
+.imagePlaceholder {
+    height: 200px;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    color: #444;
+    border: 2px dashed #333;
+}
+
+.checkList {
+    list-style: none;
+}
+
+.checkList li {
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.checkList li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--success);
+    font-weight: bold;
+}
+
+.dangerZone {
+    border-color: rgba(239, 68, 68, 0.3);
+}
+
+.dangerTitle {
+    color: var(--error);
+}
+
+.errorList {
+    list-style: none;
+}
+
+.errorList li {
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.errorList li::before {
+    content: "!";
+    position: absolute;
+    left: 0;
+    color: var(--error);
+    font-weight: bold;
+}

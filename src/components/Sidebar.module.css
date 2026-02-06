@@ -1,0 +1,117 @@
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: var(--sidebar-bg);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 1.5rem;
+    z-index: 100;
+}
+
+.logoContainer {
+    margin-bottom: 3rem;
+    padding-left: 0.5rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logoIcon {
+    font-size: 1.2rem;
+}
+
+.nav {
+    flex-grow: 1;
+}
+
+.menuLabel {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-left: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+.navList {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.navLink {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-weight: 500;
+    transition: all var(--transition-fast);
+    margin-bottom: 0.25rem;
+}
+
+.navLink:hover {
+    background: var(--surface-hover);
+    color: white;
+}
+
+.active {
+    background: rgba(139, 92, 246, 0.15);
+    /* Purple tint */
+    color: var(--primary);
+}
+
+.active:hover {
+    background: rgba(139, 92, 246, 0.25);
+    color: var(--primary);
+}
+
+.icon {
+    font-size: 1.1rem;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--surface-hover);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.userName {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: white;
+}
+
+.userRole {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}

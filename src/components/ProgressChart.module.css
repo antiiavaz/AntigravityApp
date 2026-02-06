@@ -1,0 +1,25 @@
+.container {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container h3 {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    color: #d4d4d4;
+}
+
+.chartWrapper {
+    flex-grow: 1;
+    width: 100%;
+    min-height: 0;
+    /* Flexbox trick for responsive charts */
+}
+
+.empty {
+    align-items: center;
+    justify-content: center;
+    color: #888;
+}
